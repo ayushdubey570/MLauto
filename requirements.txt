@@ -1,0 +1,18 @@
+# UI & Dashboard Output
+streamlit
+
+# Core Agent Framework
+langchain
+langgraph
+langchain-community
+
+# Free-Tier LLM Integrations
+langchain-google-genai
+langchain-groq
+
+# Data Profiling & ML Meta-features
+pandas
+scikit-learn
+
+# Environment Management
+python-dotenv
